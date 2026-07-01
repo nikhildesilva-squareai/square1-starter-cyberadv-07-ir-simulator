@@ -1,0 +1,59 @@
+[
+  {
+    "scenario_id": "S1",
+    "name": "Ransomware Outbreak",
+    "description": "Ransomware spreads across the network after phishing initial access",
+    "severity": "critical",
+    "attack_vector": "phishing",
+    "affected_systems": [
+      "workstations",
+      "file_servers",
+      "domain_controller"
+    ],
+    "playbook_phases": [
+      "detection",
+      "containment",
+      "eradication",
+      "recovery",
+      "lessons_learned"
+    ]
+  },
+  {
+    "scenario_id": "S2",
+    "name": "Data Exfiltration via Insider",
+    "description": "Privileged insider systematically exfiltrates sensitive data",
+    "severity": "high",
+    "attack_vector": "insider_threat",
+    "affected_systems": [
+      "database_servers",
+      "cloud_storage",
+      "email"
+    ],
+    "playbook_phases": [
+      "detection",
+      "containment",
+      "investigation",
+      "remediation",
+      "lessons_learned"
+    ]
+  },
+  {
+    "scenario_id": "S3",
+    "name": "Supply Chain Compromise",
+    "description": "Compromised third-party library introduces backdoor",
+    "severity": "critical",
+    "attack_vector": "supply_chain",
+    "affected_systems": [
+      "build_servers",
+      "production_apps",
+      "container_registry"
+    ],
+    "playbook_phases": [
+      "detection",
+      "scoping",
+      "containment",
+      "eradication",
+      "recovery"
+    ]
+  }
+]
